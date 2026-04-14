@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="traveloka_blue">#1498EC</color>
+    <color name="traveloka_blue_dark">#0B77D2</color>
+    <color name="traveloka_blue_light">#EAF6FF</color>
+    <color name="traveloka_bg">#F3F7FB</color>
+    <color name="traveloka_border">#DDE7F0</color>
+    <color name="traveloka_text">#1F2937</color>
+    <color name="traveloka_text_secondary">#6B7280</color>
+    <color name="traveloka_text_hint">#9CA3AF</color>
+    <color name="traveloka_orange">#FF8A2B</color>
+    <color name="traveloka_red">#FF5C5C</color>
+    <color name="traveloka_green">#13B76A</color>
+    <color name="traveloka_yellow">#FFCD4D</color>
+    <color name="traveloka_bronze">#B8824F</color>
+    <color name="traveloka_bronze_dark">#8F6034</color>
+    <color name="traveloka_chip_bg">#F6F9FC</color>
+    <color name="traveloka_shadow">#1A5C6A7A</color>
+    <color name="traveloka_gray_icon">#727D89</color>
+    <color name="traveloka_card_blue">#2B6CB0</color>
+    <color name="traveloka_card_green">#2E8B57</color>
+    <color name="traveloka_card_pink">#E14D8D</color>
+    <color name="traveloka_card_gold">#D59F27</color>
+</resources>

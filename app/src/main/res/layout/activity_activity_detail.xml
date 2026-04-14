@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/activityDetailRoot" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/traveloka_bg">
+
+    <LinearLayout
+        android:id="@+id/activityBottomSpacer"
+        android:layout_width="0dp"
+        android:layout_height="112dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/traveloka_red" android:padding="12dp" android:text="% Sale Mừng Đại lễ" android:textColor="@color/white" android:textSize="18sp" android:textStyle="bold" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:padding="16dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:id="@+id/activityDetailBottomPrice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="237.113 VND" android:textColor="@color/traveloka_orange" android:textSize="24sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="/khách" android:textColor="@color/traveloka_text_secondary" android:textSize="14sp" />
+            </LinearLayout>
+            <TextView android:id="@+id/activityFindTicketButton" android:layout_width="140dp" android:layout_height="52dp" android:background="@drawable/bg_primary_button" android:gravity="center" android:text="Tìm vé" android:textColor="@color/white" android:textSize="18sp" android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/activityBottomSpacer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <FrameLayout android:layout_width="match_parent" android:layout_height="300dp" android:background="@drawable/bg_placeholder_green">
+                <ImageView android:id="@+id/activityDetailBack" android:layout_width="42dp" android:layout_height="42dp" android:layout_marginStart="16dp" android:layout_marginTop="16dp" android:background="@drawable/bg_toolbar_round_dark" android:padding="10dp" android:src="@drawable/ic_back" android:tint="@color/white" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="top|end" android:layout_marginTop="16dp" android:layout_marginEnd="16dp" android:orientation="horizontal">
+                    <ImageView android:id="@+id/activityDetailSaveAction" android:layout_width="40dp" android:layout_height="40dp" android:background="@drawable/bg_toolbar_round_dark" android:padding="10dp" android:src="@drawable/ic_saved" android:tint="@color/white" />
+                    <ImageView android:id="@+id/activityDetailShareAction" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginStart="8dp" android:background="@drawable/bg_toolbar_round_dark" android:padding="10dp" android:src="@android:drawable/ic_menu_share" android:tint="@color/white" />
+                    <ImageView android:id="@+id/activityDetailMoreAction" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginStart="8dp" android:background="@drawable/bg_toolbar_round_dark" android:padding="10dp" android:src="@android:drawable/ic_menu_more" android:tint="@color/white" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="bottom" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:id="@+id/activityDetailName" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sun World Ba Den Mountain" android:textColor="@color/white" android:textSize="30sp" android:textStyle="bold" />
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                        <TextView android:id="@+id/activityDetailScore" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/bg_surface_blue" android:padding="10dp" android:text="9.2/10" android:textColor="@color/traveloka_blue_dark" android:textStyle="bold" />
+                        <TextView android:id="@+id/activityDetailReviewCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:text="20.564 đánh giá" android:textColor="@color/white" android:textSize="16sp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </FrameLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/white" android:orientation="vertical" android:padding="16dp">
+                <TextView android:id="@+id/activityDetailDuration" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Giờ hoạt động: 06:00-20:00" android:textColor="@color/traveloka_text" android:textSize="18sp" android:textStyle="bold" />
+                <TextView android:id="@+id/activityDetailLocation" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Tây Ninh, Việt Nam" android:textColor="@color/traveloka_text_secondary" android:textSize="16sp" />
+                <TextView android:id="@+id/activityMoreInfoAction" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Thông tin thêm về hoạt động này" android:textColor="@color/traveloka_blue_dark" android:textSize="16sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/white" android:scrollbars="none">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="16dp" android:paddingEnd="16dp">
+                    <LinearLayout android:id="@+id/activityTabTicket" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:paddingEnd="18dp"><TextView android:id="@+id/activityTabTicketLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Danh sách vé" android:textColor="@color/traveloka_blue_dark" android:textSize="18sp" android:textStyle="bold" /><View android:id="@+id/activityTabTicketIndicator" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="10dp" android:background="@color/traveloka_blue_dark" /></LinearLayout>
+                    <LinearLayout android:id="@+id/activityTabIntro" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:paddingEnd="18dp"><TextView android:id="@+id/activityTabIntroLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Giới thiệu hoạt động" android:textColor="@color/traveloka_text_secondary" android:textSize="18sp" android:textStyle="bold" /><View android:id="@+id/activityTabIntroIndicator" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="10dp" android:background="@color/traveloka_blue_dark" android:visibility="invisible" /></LinearLayout>
+                    <LinearLayout android:id="@+id/activityTabReview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:paddingEnd="18dp"><TextView android:id="@+id/activityTabReviewLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Đánh giá" android:textColor="@color/traveloka_text_secondary" android:textSize="18sp" android:textStyle="bold" /><View android:id="@+id/activityTabReviewIndicator" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="10dp" android:background="@color/traveloka_blue_dark" android:visibility="invisible" /></LinearLayout>
+                    <LinearLayout android:id="@+id/activityTabInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical"><TextView android:id="@+id/activityTabInfoLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Thông tin thêm" android:textColor="@color/traveloka_text_secondary" android:textSize="18sp" android:textStyle="bold" /><View android:id="@+id/activityTabInfoIndicator" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="10dp" android:background="@color/traveloka_blue_dark" android:visibility="invisible" /></LinearLayout>
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <LinearLayout android:id="@+id/activitySectionTickets" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none"><LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal"><TextView android:id="@+id/activityDateToday" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/bg_chip_selected" android:paddingStart="16dp" android:paddingTop="10dp" android:paddingEnd="16dp" android:paddingBottom="10dp" android:text="Hôm nay" android:textColor="@color/white" android:textStyle="bold" /><TextView android:id="@+id/activityDateTomorrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:background="@drawable/bg_chip_unselected" android:paddingStart="16dp" android:paddingTop="10dp" android:paddingEnd="16dp" android:paddingBottom="10dp" android:text="Ngày mai" android:textColor="@color/traveloka_blue_dark" android:textStyle="bold" /><TextView android:id="@+id/activityDateSunday" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:background="@drawable/bg_chip_unselected" android:paddingStart="16dp" android:paddingTop="10dp" android:paddingEnd="16dp" android:paddingBottom="10dp" android:text="CN, 12 thg 4" android:textColor="@color/traveloka_blue_dark" android:textStyle="bold" /><TextView android:id="@+id/activityDateMonday" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:background="@drawable/bg_chip_unselected" android:paddingStart="16dp" android:paddingTop="10dp" android:paddingEnd="16dp" android:paddingBottom="10dp" android:text="Th 2, 13 thg 4" android:textColor="@color/traveloka_blue_dark" android:textStyle="bold" /></LinearLayout></HorizontalScrollView>
+                <TextView android:id="@+id/activityTicketOriginalPrice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="250.000 VND" android:textColor="@color/traveloka_text_hint" android:textSize="15sp" />
+                <TextView android:id="@+id/activityTicketPricePrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="237.113 VND" android:textColor="@color/traveloka_orange" android:textSize="28sp" android:textStyle="bold" />
+                <TextView android:id="@+id/activityTicketSelectPrimary" android:layout_width="140dp" android:layout_height="46dp" android:layout_marginTop="12dp" android:background="@drawable/bg_primary_button" android:gravity="center" android:text="Chọn" android:textColor="@color/white" android:textSize="18sp" android:textStyle="bold" />
+                <TextView android:id="@+id/activityTicketPriceSecondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="664.948 VND" android:textColor="@color/traveloka_orange" android:textSize="28sp" android:textStyle="bold" />
+                <TextView android:id="@+id/activityTicketSelectSecondary" android:layout_width="140dp" android:layout_height="46dp" android:layout_marginTop="12dp" android:background="@drawable/bg_primary_button" android:gravity="center" android:text="Chọn" android:textColor="@color/white" android:textSize="18sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/activitySectionIntro" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" android:visibility="gone"><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Điểm nổi bật của hoạt động này" android:textColor="@color/traveloka_text" android:textSize="24sp" android:textStyle="bold" /><TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="• Chinh phục đỉnh cao 986m của núi Bà Đen.\n• Tham quan tượng Phật Bà Tây Bổ Đà Sơn.\n• Trải nghiệm hành trình xuyên mây trên hai tuyến cáp treo hiện đại.\n• Đắm chìm trong không gian văn hóa rực rỡ và các màn trình diễn đặc sắc." android:textColor="@color/traveloka_text" android:textSize="17sp" /></LinearLayout>
+
+            <LinearLayout android:id="@+id/activitySectionReviews" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" android:visibility="gone">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Ratings &amp; Review" android:textColor="@color/traveloka_text" android:textSize="24sp" android:textStyle="bold" />
+                <TextView android:id="@+id/activityReviewScore" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:background="@drawable/bg_surface_blue" android:padding="10dp" android:text="9.2/10" android:textColor="@color/traveloka_blue_dark" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Khách đã xác minh: Trải nghiệm đầu tiên đặt vé thông qua app thật tuyệt vời..." android:textColor="@color/traveloka_text" android:textSize="16sp" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@+id/activityExperienceRecyclerView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:clipToPadding="false" android:paddingEnd="8dp" />
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/activitySectionInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" android:visibility="gone">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Thông tin thêm" android:textColor="@color/traveloka_text" android:textSize="24sp" android:textStyle="bold" />
+                <TextView android:id="@+id/activityProviderButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:background="@drawable/bg_card_white" android:padding="16dp" android:text="Công viên giải trí Sun World · Xem nhà tour" android:textColor="@color/traveloka_text" android:textSize="17sp" />
+                <TextView android:id="@+id/activityHelpCenterAction" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:background="@drawable/bg_card_white" android:padding="16dp" android:text="Trung tâm trợ giúp Xperience" android:textColor="@color/traveloka_text" android:textSize="17sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/hotelDetailRoot" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/traveloka_bg">
+
+    <LinearLayout
+        android:id="@+id/hotelBottomBar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView android:id="@+id/hotelBottomPrice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="398.306 VND" android:textColor="@color/traveloka_orange" android:textSize="24sp" android:textStyle="bold" />
+            <TextView android:id="@+id/hotelBottomTotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Tổng giá 460.043 VND cho 1 phòng" android:textColor="@color/traveloka_text_secondary" android:textSize="14sp" />
+        </LinearLayout>
+
+        <TextView android:id="@+id/hotelBottomSelectRoomButton" android:layout_width="150dp" android:layout_height="52dp" android:background="@drawable/bg_primary_button" android:gravity="center" android:text="Chọn phòng" android:textColor="@color/white" android:textSize="18sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/hotelDetailScrollView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/hotelBottomBar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <FrameLayout android:id="@+id/hotelSectionOverview" android:layout_width="match_parent" android:layout_height="320dp" android:background="@drawable/bg_placeholder_gold">
+                <ImageView android:id="@+id/hotelDetailBack" android:layout_width="42dp" android:layout_height="42dp" android:layout_marginStart="16dp" android:layout_marginTop="16dp" android:background="@drawable/bg_toolbar_round_dark" android:padding="10dp" android:src="@drawable/ic_back" android:tint="@color/white" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="top|end" android:layout_marginTop="16dp" android:layout_marginEnd="16dp" android:orientation="horizontal">
+                    <ImageView android:id="@+id/hotelDetailPromoAction" android:layout_width="40dp" android:layout_height="40dp" android:background="@drawable/bg_toolbar_round_dark" android:padding="10dp" android:src="@android:drawable/ic_dialog_info" android:tint="@color/white" />
+                    <ImageView android:id="@+id/hotelDetailSaveAction" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginStart="8dp" android:background="@drawable/bg_toolbar_round_dark" android:padding="10dp" android:src="@drawable/ic_saved" android:tint="@color/white" />
+                    <ImageView android:id="@+id/hotelDetailMoreAction" android:layout_width="40dp" android:layout_height="40dp" android:layout_marginStart="8dp" android:background="@drawable/bg_toolbar_round_dark" android:padding="10dp" android:src="@android:drawable/ic_menu_more" android:tint="@color/white" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="bottom" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:id="@+id/hotelDetailName" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Mộc Hotel Hưng Yên" android:textColor="@color/white" android:textSize="32sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/hotelDetailLocation" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Mỹ Hào, Tỉnh Hưng Yên" android:textColor="@color/white" android:textSize="18sp" />
+                </LinearLayout>
+            </FrameLayout>
+
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="16dp" app:cardCornerRadius="20dp" app:cardElevation="4dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                        <TextView android:id="@+id/hotelDetailScore" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/bg_surface_blue" android:padding="10dp" android:text="9.6/10" android:textColor="@color/traveloka_blue_dark" android:textSize="18sp" android:textStyle="bold" />
+                        <TextView android:id="@+id/hotelDetailReviewCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="5 đánh giá" android:textColor="@color/traveloka_text" android:textSize="16sp" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/hotelDetailAddress" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="3 Ngõ 1 Nguyễn Văn Linh..." android:textColor="@color/traveloka_text_secondary" android:textSize="15sp" />
+                    <TextView android:id="@+id/hotelDetailIntro" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Giới thiệu cơ sở lưu trú..." android:textColor="@color/traveloka_text" android:textSize="16sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="16dp" android:paddingEnd="16dp">
+                    <LinearLayout android:id="@+id/hotelTabOverview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:paddingEnd="18dp"><TextView android:id="@+id/hotelTabOverviewLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tổng quan" android:textColor="@color/traveloka_blue_dark" android:textSize="18sp" android:textStyle="bold" /><View android:id="@+id/hotelTabOverviewIndicator" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="10dp" android:background="@color/traveloka_blue_dark" /></LinearLayout>
+                    <LinearLayout android:id="@+id/hotelTabRooms" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:paddingEnd="18dp"><TextView android:id="@+id/hotelTabRoomsLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Phòng" android:textColor="@color/traveloka_text_secondary" android:textSize="18sp" android:textStyle="bold" /><View android:id="@+id/hotelTabRoomsIndicator" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="10dp" android:background="@color/traveloka_blue_dark" android:visibility="invisible" /></LinearLayout>
+                    <LinearLayout android:id="@+id/hotelTabLocation" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical" android:paddingEnd="18dp"><TextView android:id="@+id/hotelTabLocationLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Vị trí" android:textColor="@color/traveloka_text_secondary" android:textSize="18sp" android:textStyle="bold" /><View android:id="@+id/hotelTabLocationIndicator" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="10dp" android:background="@color/traveloka_blue_dark" android:visibility="invisible" /></LinearLayout>
+                    <LinearLayout android:id="@+id/hotelTabPolicy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical"><TextView android:id="@+id/hotelTabPolicyLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Chính sách" android:textColor="@color/traveloka_text_secondary" android:textSize="18sp" android:textStyle="bold" /><View android:id="@+id/hotelTabPolicyIndicator" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="10dp" android:background="@color/traveloka_blue_dark" android:visibility="invisible" /></LinearLayout>
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <com.google.android.material.card.MaterialCardView android:id="@+id/hotelSectionRooms" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="16dp" app:cardCornerRadius="20dp" app:cardElevation="3dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Phòng có sẵn" android:textColor="@color/traveloka_blue_dark" android:textSize="24sp" android:textStyle="bold" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Standard Double Room · 20.0 m² · 1 giường cỡ king" android:textColor="@color/traveloka_text" android:textSize="18sp" android:textStyle="bold" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/bg_surface_green" android:padding="10dp" android:text="Miễn phí hủy phòng" android:textColor="@color/traveloka_green" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:background="@drawable/bg_surface_blue" android:padding="10dp" android:text="WiFi miễn phí" android:textColor="@color/traveloka_blue_dark" android:textStyle="bold" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/hotelRoomSecondaryPrice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="433.247 VND" android:textColor="@color/traveloka_text_hint" android:textSize="16sp" />
+                    <TextView android:id="@+id/hotelRoomPrimaryPrice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="398.306 VND" android:textColor="@color/traveloka_orange" android:textSize="26sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/hotelChooseRoomButton" android:layout_width="160dp" android:layout_height="48dp" android:layout_marginTop="12dp" android:background="@drawable/bg_primary_button" android:gravity="center" android:text="Đặt phòng" android:textColor="@color/white" android:textSize="18sp" android:textStyle="bold" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:id="@+id/hotelSectionLocation" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" app:cardCornerRadius="20dp" app:cardElevation="3dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Vị trí" android:textColor="@color/traveloka_text" android:textSize="24sp" android:textStyle="bold" />
+                        <TextView android:id="@+id/hotelViewMapAction" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Xem bản đồ" android:textColor="@color/traveloka_blue_dark" android:textSize="16sp" android:textStyle="bold" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/hotelLocationAddressText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="3 Ngõ 1 Nguyễn Văn Linh..." android:textColor="@color/traveloka_text_secondary" android:textSize="16sp" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Nearby Places\nOcean Park 3 - 6.55 km\nChùa Nôm - 7.97 km" android:textColor="@color/traveloka_text" android:textSize="16sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:id="@+id/hotelSectionPolicy" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="16dp" app:cardCornerRadius="20dp" app:cardElevation="3dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Chính sách lưu trú" android:textColor="@color/traveloka_text" android:textSize="24sp" android:textStyle="bold" />
+                        <TextView android:id="@+id/hotelViewAllPolicy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Xem tất cả" android:textColor="@color/traveloka_blue_dark" android:textSize="16sp" android:textStyle="bold" />
+                    </LinearLayout>
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:background="@drawable/bg_warning_box" android:padding="14dp" android:text="Vui lòng đảm bảo rằng bạn đã nắm rõ thời gian nhận và trả phòng cụ thể này." android:textColor="#B66A13" android:textSize="16sp" />
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Giờ nhận phòng / trả phòng\nNhận phòng từ 14:00\nTrả phòng trước 12:00" android:textColor="@color/traveloka_text" android:textSize="17sp" />
+                    <TextView android:id="@+id/hotelReviewSummary" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="9.6/10 · Xuất sắc" android:textColor="@color/traveloka_blue_dark" android:textSize="18sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/hotelSeeAllReviewsAction" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Xem tất cả đánh giá" android:textColor="@color/traveloka_blue_dark" android:textSize="16sp" android:textStyle="bold" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:layout_marginBottom="16dp" app:cardCornerRadius="20dp" app:cardElevation="3dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="16dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Giảm giá 150K VND" android:textColor="@color/traveloka_text" android:textSize="20sp" android:textStyle="bold" />
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Giao dịch tối thiểu 2 triệu VND bằng thẻ OCB" android:textColor="@color/traveloka_text_secondary" android:textSize="14sp" />
+                    </LinearLayout>
+                    <TextView android:id="@+id/hotelCouponApplyButton" android:layout_width="110dp" android:layout_height="44dp" android:background="@drawable/bg_copy_button" android:gravity="center" android:text="Áp dụng" android:textColor="@color/traveloka_blue_dark" android:textSize="16sp" android:textStyle="bold" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView android:id="@+id/hotelViewAllCoupons" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" android:layout_marginBottom="24dp" android:text="Xem tất cả coupon" android:textColor="@color/traveloka_blue_dark" android:textSize="16sp" android:textStyle="bold" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

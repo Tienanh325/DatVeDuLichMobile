@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/flightSearchRoot" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/traveloka_bg" android:fillViewport="true">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_hero_flight" android:orientation="vertical" android:padding="16dp">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                <ImageView android:id="@+id/flightSearchBack" android:layout_width="42dp" android:layout_height="42dp" android:background="@drawable/bg_toolbar_round_white" android:padding="10dp" android:src="@drawable/ic_back" android:tint="@color/traveloka_text" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Vietnam Airlines" android:textColor="@color/white" android:textSize="18sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Thả ga du lịch khám phá" android:textColor="@color/white" android:textSize="28sp" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Giảm đến 29%" android:textColor="@color/white" android:textSize="18sp" android:textStyle="bold" />
+                </LinearLayout>
+                <ImageView android:id="@+id/flightSearchBell" android:layout_width="42dp" android:layout_height="42dp" android:background="@drawable/bg_toolbar_round_white" android:padding="10dp" android:src="@android:drawable/ic_popup_reminder" android:tint="@color/traveloka_text" />
+            </LinearLayout>
+
+            <TextView android:id="@+id/flightBannerAction" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="end" android:layout_marginTop="14dp" android:background="@drawable/bg_badge_sale" android:paddingStart="14dp" android:paddingTop="8dp" android:paddingEnd="14dp" android:paddingBottom="8dp" android:text="Xem chi tiết" android:textColor="@color/white" android:textSize="15sp" android:textStyle="bold" />
+
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" app:cardCornerRadius="24dp" app:cardElevation="6dp" app:strokeColor="@color/traveloka_border" app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <LinearLayout android:id="@+id/flightModeSingleTab" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingTop="14dp">
+                            <TextView android:id="@+id/flightModeSingleLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="Một chiều / Khứ hồi" android:textColor="@color/traveloka_blue_dark" android:textSize="18sp" android:textStyle="bold" />
+                            <View android:id="@+id/flightModeSingleIndicator" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="12dp" android:background="@color/traveloka_blue_dark" />
+                        </LinearLayout>
+                        <LinearLayout android:id="@+id/flightModeMultiTab" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingTop="14dp">
+                            <TextView android:id="@+id/flightModeMultiLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="Nhiều thành phố" android:textColor="@color/traveloka_text_secondary" android:textSize="18sp" android:textStyle="bold" />
+                            <View android:id="@+id/flightModeMultiIndicator" android:layout_width="match_parent" android:layout_height="4dp" android:layout_marginTop="12dp" android:background="@color/traveloka_blue_dark" android:visibility="invisible" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <LinearLayout android:id="@+id/flightSingleTripContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                        <TextView android:id="@+id/flightFieldFrom" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="10dp" android:paddingBottom="10dp" android:text="TP HCM (SGN)" android:textColor="@color/traveloka_text" android:textSize="18sp" />
+                        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/traveloka_border" />
+                        <LinearLayout android:id="@+id/flightFieldTo" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="10dp" android:paddingBottom="10dp">
+                            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Bangkok (BKKA)" android:textColor="@color/traveloka_text" android:textSize="18sp" />
+                            <ImageView android:id="@+id/flightSwapAction" android:layout_width="36dp" android:layout_height="36dp" android:background="@drawable/bg_surface_blue" android:padding="9dp" android:src="@android:drawable/ic_menu_rotate" android:tint="@color/traveloka_blue_dark" />
+                        </LinearLayout>
+                        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/traveloka_border" />
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                            <TextView android:id="@+id/flightFieldDate" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:paddingTop="12dp" android:paddingBottom="12dp" android:text="Th 6, 10 thg 4 2026" android:textColor="@color/traveloka_text" android:textSize="17sp" />
+                            <TextView android:id="@+id/flightFieldReturnDate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingTop="12dp" android:paddingBottom="12dp" android:text="+ Ngày về" android:textColor="@color/traveloka_blue_dark" android:textSize="17sp" android:textStyle="bold" />
+                        </LinearLayout>
+                        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/traveloka_border" />
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+                            <TextView android:id="@+id/flightFieldPassengers" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="1 người lớn · 0 trẻ em" android:textColor="@color/traveloka_text" android:textSize="16sp" />
+                            <TextView android:id="@+id/flightFieldClass" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/bg_surface_blue" android:paddingStart="14dp" android:paddingTop="10dp" android:paddingEnd="14dp" android:paddingBottom="10dp" android:text="Economy" android:textColor="@color/traveloka_text" android:textSize="16sp" android:textStyle="bold" />
+                        </LinearLayout>
+                        <TextView android:id="@+id/flightSearchButton" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="18dp" android:background="@drawable/bg_primary_button" android:gravity="center" android:text="Tìm kiếm" android:textColor="@color/white" android:textSize="20sp" android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <LinearLayout android:id="@+id/flightMultiCityContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" android:visibility="gone">
+                        <TextView android:id="@+id/flightMultiTripOne" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_chip_unselected" android:padding="16dp" android:text="Chuyến bay 1\nTP HCM (SGN) → Bangkok (BKKA)\nTh 7, 11 thg 4 2026" android:textColor="@color/traveloka_text" android:textSize="17sp" />
+                        <TextView android:id="@+id/flightMultiTripTwo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:background="@drawable/bg_chip_unselected" android:padding="16dp" android:text="Chuyến bay 2\nChọn thành phố / sân bay đến\nChọn ngày khởi hành" android:textColor="@color/traveloka_text_hint" android:textSize="17sp" />
+                        <TextView android:id="@+id/flightAddTripButton" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="12dp" android:background="@drawable/bg_chip_unselected" android:gravity="center" android:text="Thêm chuyến bay khác" android:textColor="@color/traveloka_blue_dark" android:textSize="18sp" android:textStyle="bold" />
+                        <TextView android:id="@+id/flightSearchMultiButton" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginTop="14dp" android:background="@drawable/bg_primary_button" android:gravity="center" android:text="Tìm kiếm" android:textColor="@color/white" android:textSize="20sp" android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:paddingStart="16dp" android:paddingEnd="16dp" android:text="Mã ưu đãi bay tặng bạn" android:textColor="@color/traveloka_text" android:textSize="22sp" android:textStyle="bold" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/flightPromoRecyclerView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:clipToPadding="false" android:paddingStart="16dp" android:paddingEnd="8dp" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:paddingStart="16dp" android:paddingEnd="16dp" android:text="Bay quốc tế giá tốt, chỉ từ 2.5 triệu" android:textColor="@color/traveloka_text" android:textSize="22sp" android:textStyle="bold" />
+
+        <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:paddingStart="16dp" android:paddingEnd="16dp" android:scrollbars="none">
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                <TextView android:id="@+id/flightRegionChina" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/bg_chip_selected" android:paddingStart="18dp" android:paddingTop="10dp" android:paddingEnd="18dp" android:paddingBottom="10dp" android:text="Trung Quốc" android:textColor="@color/white" android:textSize="15sp" android:textStyle="bold" />
+                <TextView android:id="@+id/flightRegionKorea" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:background="@drawable/bg_chip_unselected" android:paddingStart="18dp" android:paddingTop="10dp" android:paddingEnd="18dp" android:paddingBottom="10dp" android:text="Hàn Quốc" android:textColor="@color/traveloka_blue_dark" android:textSize="15sp" android:textStyle="bold" />
+                <TextView android:id="@+id/flightRegionJapan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:background="@drawable/bg_chip_unselected" android:paddingStart="18dp" android:paddingTop="10dp" android:paddingEnd="18dp" android:paddingBottom="10dp" android:text="Nhật Bản" android:textColor="@color/traveloka_blue_dark" android:textSize="15sp" android:textStyle="bold" />
+                <TextView android:id="@+id/flightRegionIndonesia" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:background="@drawable/bg_chip_unselected" android:paddingStart="18dp" android:paddingTop="10dp" android:paddingEnd="18dp" android:paddingBottom="10dp" android:text="Indonesia" android:textColor="@color/traveloka_blue_dark" android:textSize="15sp" android:textStyle="bold" />
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:orientation="vertical" android:paddingStart="16dp" android:paddingEnd="16dp">
+            <TextView android:id="@+id/flightFeaturedCardOneAction" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_card_white" android:padding="16dp" android:text="Hà Nội - TP HCM\nTh 5, 24 thg 9 2026\n851.240 VND\nTìm chuyến bay" android:textColor="@color/traveloka_text" android:textSize="18sp" />
+            <TextView android:id="@+id/flightFeaturedCardTwoAction" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:background="@drawable/bg_card_white" android:padding="16dp" android:text="Đà Nẵng - TP HCM\nTh 6, 25 thg 9 2026\n838.889 VND\nTìm chuyến bay" android:textColor="@color/traveloka_text" android:textSize="18sp" />
+        </LinearLayout>
+
+        <TextView android:id="@+id/flightMoreDealsButton" android:layout_width="match_parent" android:layout_height="54dp" android:layout_marginStart="16dp" android:layout_marginTop="18dp" android:layout_marginEnd="16dp" android:layout_marginBottom="28dp" android:background="@drawable/bg_primary_button" android:gravity="center" android:text="Xem thêm ưu đãi bay!" android:textColor="@color/white" android:textSize="18sp" android:textStyle="bold" />
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>
