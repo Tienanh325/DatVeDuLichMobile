@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="Bảng điều khiển" />
+    <item
+        android:id="@+id/nav_bookings"
+        android:icon="@drawable/ic_bookings"
+        android:title="Đặt chỗ" />
+    <item
+        android:id="@+id/nav_services"
+        android:icon="@drawable/ic_explore"
+        android:title="Dịch vụ" />
+    <item
+        android:id="@+id/nav_partners"
+        android:icon="@drawable/ic_profile"
+        android:title="Thông tin" />
+</menu>

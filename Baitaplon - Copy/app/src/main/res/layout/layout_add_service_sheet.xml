@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_bottom_sheet"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="20dp"
+        android:background="#E2E8F0" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Thêm dịch vụ mới"
+        android:textColor="#1A202C"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/btnAddTour"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackground"
+        android:drawableStart="@drawable/ic_image"
+        android:drawablePadding="12dp"
+        android:gravity="center_vertical"
+        android:paddingVertical="14dp"
+        android:text="Thêm Tour(khu vui chơi)"
+        android:textColor="#2D3748"
+        android:textSize="16sp"
+        android:drawableTint="#4A5568" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#F7FAFC" />
+
+    <TextView
+        android:id="@+id/btnAddHotel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackground"
+        android:drawableStart="@drawable/ic_image"
+        android:drawablePadding="12dp"
+        android:gravity="center_vertical"
+        android:paddingVertical="14dp"
+        android:text="Thêm Khách sạn"
+        android:textColor="#2D3748"
+        android:textSize="16sp"
+        android:drawableTint="#4A5568" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#F7FAFC" />
+
+    <TextView
+        android:id="@+id/btnAddFlight"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackground"
+        android:drawableStart="@drawable/ic_image"
+        android:drawablePadding="12dp"
+        android:gravity="center_vertical"
+        android:paddingVertical="14dp"
+        android:text="Thêm Vé máy bay"
+        android:textColor="#2D3748"
+        android:textSize="16sp"
+        android:drawableTint="#4A5568" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#F7FAFC" />
+
+    <TextView
+        android:id="@+id/btnAddTrain"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackground"
+        android:drawableStart="@drawable/ic_image"
+        android:drawablePadding="12dp"
+        android:gravity="center_vertical"
+        android:paddingVertical="14dp"
+        android:text="Thêm Vé tàu hỏa"
+        android:textColor="#2D3748"
+        android:textSize="16sp"
+        android:drawableTint="#4A5568" />
+
+</LinearLayout>

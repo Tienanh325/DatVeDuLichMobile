@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.baitaplon">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Baitaplon">
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="com.example.baitaplon.AdminDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.baitaplon.AdminBookingManagementActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.baitaplon.AdminFlightFormActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.baitaplon.AdminTourFormActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.baitaplon.AdminHotelFormActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.baitaplon.AdminTrainFormActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true" />
+        <activity android:name=".HotelDetailActivity" />
+        <activity android:name=".HotelSearchActivity" />
+        <activity android:name=".FlightSearchActivity" />
+        <activity android:name=".FlightResultsActivity" />
+        <activity android:name=".ActivityExploreActivity" />
+        <activity android:name=".ActivitySearchActivity" />
+        <activity android:name=".ActivityDetailActivity" />
+        <activity android:name=".HotelBookingActivity" />
+        <activity android:name=".HotelQRPaymentActivity" />
+        <activity android:name=".AllTransactionsActivity" />
+        <activity android:name=".EditProfileActivity" />
+
+        <activity android:name=".TrainSearchActivity" />
+        <activity android:name=".TrainResultsActivity" />
+        <activity android:name=".TrainBookingActivity" />
+        <activity android:name=".TrainQRPaymentActivity" />
+        <activity android:name=".HotelMapActivity" />
+        <activity android:name=".HotelResultsActivity" />
+        <activity android:name=".FlightDetailActivity" />
+        <activity android:name=".FlightPassengerInfoActivity" />
+        <activity android:name=".FlightCheckoutActivity" />
+        <activity android:name=".FlightQrPaymentActivity" />
+        <activity android:name=".ActivityResultsActivity" />
+        <activity android:name=".ActivityBookingActivity" />
+        <activity android:name=".ActivityQrPaymentActivity" />
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="YOUR_API_KEY_HERE" />
+    </application>
+
+</manifest>

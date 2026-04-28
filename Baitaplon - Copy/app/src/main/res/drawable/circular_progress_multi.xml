@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base track -->
+    <item>
+        <shape android:shape="ring" android:thickness="10dp" android:useLevel="false">
+            <solid android:color="#F0F2F5" />
+        </shape>
+    </item>
+    <!-- Slice 1: Tour & Khu vui chơi (Largest) -->
+    <item>
+        <rotate android:fromDegrees="0" android:toDegrees="360">
+            <shape android:shape="ring" android:thickness="10dp" android:useLevel="true">
+                <solid android:color="@color/traveloka_blue" />
+            </shape>
+        </rotate>
+    </item>
+</layer-list>

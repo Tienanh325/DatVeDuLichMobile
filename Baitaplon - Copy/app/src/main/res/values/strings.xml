@@ -1,0 +1,223 @@
+<resources>
+    <string name="app_name">Baitaplon</string>
+
+    <!-- Home Screen -->
+    <string name="search_hint_promo">Tìm kiếm khách sạn</string>
+    <string name="user_tier_bronze">Bronze</string>
+    <string name="traveloka_points">Traveloka Points</string>
+
+    <!-- Services -->
+    <string name="service_train">Tàu hỏa</string>
+    <string name="service_train_short">TÀU</string>
+    <string name="service_train_desc">Tìm chuyến tàu</string>
+    <string name="service_flight">Vé máy bay</string>
+    <string name="service_flight_short">Bay</string>
+    <string name="service_flight_desc">Tìm chuyến bay</string>
+    <string name="service_hotel">Khách sạn</string>
+    <string name="service_hotel_short">KS</string>
+    <string name="service_hotel_desc">Tìm khách sạn</string>
+    <string name="service_activity">Hoạt động du lịch</string>
+    <string name="service_activity_short">Tour</string>
+    <string name="service_bus">Vé xe khách</string>
+    <string name="service_bus_short">Xe</string>
+    <string name="service_cruise">Du thuyền</string>
+    <string name="service_cruise_short">Tàu</string>
+    <string name="service_combo">Combo dịch vụ</string>
+    <string name="service_combo_short">CB</string>
+    <string name="service_airport">Đưa đón sân bay</string>
+    <string name="service_airport_short">Đón</string>
+
+    <!-- Sections -->
+    <string name="great_recommendations_title">Đề xuất Tuyệt Vời</string>
+    <string name="great_recommendations_subtitle">Gợi ý hoàn hảo cho chuyến đi trọn vẹn</string>
+    <string name="view_more">Xem thêm</string>
+
+    <!-- Chips -->
+    <string name="chip_vui_choi">Vui chơi</string>
+    <string name="chip_all">Tất cả</string>
+
+    <!-- Hotel Search Screen -->
+    <string name="hotel_search_title_default">Khám phá kỳ lưu trú tiếp theo của bạn</string>
+    <string name="hotel_search_title_foreign">Khám phá kỳ lưu trú ở nước ngoài</string>
+    <string name="hotel_destination_label">Điểm đến</string>
+    <string name="hotel_destination_default">Gần tôi</string>
+    <string name="hotel_destination_foreign">Seoul, Busan, đảo Jeju...</string>
+    <string name="hotel_stay_tab_all">Tất cả kỳ lưu trú</string>
+    <string name="hotel_stay_tab_foreign">Ở nước ngoài</string>
+    <string name="hotel_search_button">Tìm kiếm</string>
+    <string name="hotel_map_button">Bản đồ</string>
+    <string name="hotel_recent_viewed">Đã xem gần đây</string>
+
+    <!-- Hotel Detail Screen -->
+    <string name="hotel_detail_select_room">Chọn phòng</string>
+    <string name="hotel_detail_book_room">Đặt phòng</string>
+    <string name="hotel_tab_overview">Tổng quan</string>
+    <string name="hotel_tab_rooms">Phòng</string>
+    <string name="hotel_tab_location">Vị trí</string>
+    <string name="hotel_tab_policy">Chính sách</string>
+    <string name="hotel_available_rooms">Phòng có sẵn</string>
+    <string name="hotel_stay_policy">Chính sách lưu trú</string>
+    <string name="hotel_view_all">Xem tất cả</string>
+    <string name="hotel_view_map">Xem bản đồ</string>
+    <string name="hotel_see_all_reviews">Xem tất cả đánh giá</string>
+    <string name="hotel_coupon_apply">Áp dụng</string>
+    <string name="free_cancellation">Miễn phí hủy phòng</string>
+    <string name="free_wifi">WiFi miễn phí</string>
+    <string name="hotel_policy_warning">Vui lòng đảm bảo rằng bạn đã nắm rõ thời gian nhận và trả phòng cụ thể này.</string>
+    <string name="hotel_check_in_out">Giờ nhận phòng / trả phòng\nNhận phòng từ 14:00\nTrả phòng trước 12:00</string>
+    <string name="hotel_nearby_places">Địa điểm lân cận</string>
+
+    <!-- Flight Search Screen -->
+    <string name="flight_search_title">Thả ga du lịch khám phá</string>
+    <string name="flight_search_subtitle">Vietnam Airlines</string>
+    <string name="flight_view_detail">Xem chi tiết</string>
+    <string name="flight_tab_single">Một chiều / Khứ hồi</string>
+    <string name="flight_tab_multi">Nhiều thành phố</string>
+    <string name="flight_field_return_date">+ Ngày về</string>
+    <string name="flight_search_button_label">Tìm kiếm</string>
+    <string name="flight_add_trip">Thêm chuyến bay khác</string>
+    <string name="flight_intl_title">Bay quốc tế giá tốt, chỉ từ 2.5 triệu</string>
+
+    <!-- Flight Results Screen -->
+    <string name="flight_sort">Sắp xếp</string>
+    <string name="flight_filter_baggage">Bao gồm hành lý</string>
+    <string name="flight_filter_festival">Lễ hội</string>
+    <string name="flight_filter_voucher">Voucher</string>
+
+    <!-- Item Common -->
+    <string name="tax_and_fees_not_included">Chưa bao gồm thuế và phí</string>
+    <string name="copy_label">COPY</string>
+    <string name="direct_flight">Bay thẳng</string>
+    <!-- Activity Explore Screen -->
+    <string name="activity_explore_title">Khám phá VinWonders</string>
+    <string name="activity_search_hint">Tìm tour, tìm massage &amp; spa</string>
+    <string name="activity_map">Bản đồ</string>
+    <string name="activity_search_button">Tìm kiếm</string>
+
+    <!-- Activity Detail Screen -->
+    <string name="activity_per_guest">/khách</string>
+    <string name="activity_find_ticket">Tìm vé</string>
+    <string name="activity_reviews_suffix">đánh giá</string>
+    <string name="activity_operating_hours">Giờ hoạt động: 06:00-20:00</string>
+    <string name="activity_more_info_label">Thông tin thêm về hoạt động này</string>
+    <string name="activity_tab_tickets">Danh sách vé</string>
+    <string name="activity_tab_intro">Giới thiệu hoạt động</string>
+    <string name="activity_tab_reviews">Đánh giá</string>
+    <string name="activity_tab_more_info">Thông tin thêm</string>
+    <string name="activity_date_today">Hôm nay</string>
+    <string name="activity_date_tomorrow">Ngày mai</string>
+    <string name="activity_select_button">Chọn</string>
+    <string name="activity_highlights_title">Điểm nổi bật của hoạt động này</string>
+    <string name="activity_highlights_content">• Chinh phục đỉnh cao 986m của núi Bà Đen.\n• Tham quan tượng Phật Bà Tây Bổ Đà Sơn.\n• Trải nghiệm hành trình xuyên mây trên hai tuyến cáp treo hiện đại.\n• Đắm chìm trong không gian văn hóa rực rỡ và các màn trình diễn đặc sắc.</string>
+    <string name="activity_ratings_reviews_title">Ratings &amp; Review</string>
+    <string name="activity_verified_review_sample">Khách đã xác minh: Trải nghiệm đầu tiên đặt vé thông qua app thật tuyệt vời...</string>
+    <string name="activity_provider_info">Công viên giải trí Sun World · Xem nhà tour</string>
+    <string name="activity_help_center">Trung tâm trợ giúp Xperience</string>
+
+    <!-- Profile Options -->
+    <string name="profile_points_suffix">Xu</string>
+    <string name="profile_points_desc">Tích lũy điểm và khám phá thêm nhiều cách khác</string>
+    <string name="profile_tasks">Nhiệm vụ của tôi</string>
+    <string name="profile_tasks_desc">Hoàn thành càng nhiều Nhiệm vụ, kiếm càng nhiều phần thưởng</string>
+    <string name="profile_reward_zone">Reward Zone</string>
+    <string name="profile_reward_zone_desc">Xem tiến độ hoặc bắt đầu nhiệm vụ mới</string>
+    <string name="profile_affiliate">Traveloka Affiliate</string>
+    <string name="profile_affiliate_desc">Chia sẻ khách sạn và trải nghiệm du lịch yêu thích cùng bạn bè</string>
+
+    <!-- Profile Member Options -->
+    <string name="profile_passenger_info">Thông tin cá nhân</string>
+    <string name="profile_passenger_info_desc">Quản lý thông tin cá nhân đã lưu và địa chỉ đã lưu của bạn</string>
+    <string name="profile_contact_us_desc">Yêu cầu hỗ trợ từ dịch vụ Chăm sóc khách hàng</string>
+    <string name="profile_settings">Cài đặt</string>
+    <string name="profile_settings_desc">Xem và tùy chỉnh cài đặt cho tài khoản</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_search_hint">Tìm kiếm...</string>
+    <string name="profile_logged_in_google">Đã đăng nhập bằng Google</string>
+    <string name="profile_posts_count">%1$d</string>
+    <string name="profile_posts_suffix">Bài viết</string>
+    <string name="profile_view_my_profile">Xem hồ sơ của tôi</string>
+    <string name="profile_bronze_status">Bạn là Bronze Priority của chúng tôi</string>
+    <string name="profile_payment_section">Lựa chọn thanh toán của tôi</string>
+    <string name="profile_payment_option">Thanh toán</string>
+    <string name="profile_payment_desc">Thêm hoặc quản lý các thẻ đã lưu</string>
+    <string name="profile_reward_section">Phần thưởng của tôi</string>
+    <string name="profile_member_section">Tính năng dành cho thành viên</string>
+
+
+
+
+
+    <!-- Explore/Search Screen -->
+    <string name="explore_search_hint">Tìm kiếm hoạt động</string>
+    <string name="explore_title">Khám phá dành cho bạn</string>
+    <string name="explore_category_fun">VÉ VUI CHƠI</string>
+    <string name="explore_location_ly_thai_to">Lý Thái Tổ</string>
+    <string name="explore_location_hang_dao">Hàng Đào</string>
+    <string name="explore_rating_reviews_format">%1$.1f/10 · %2$d đánh giá</string>
+    <string name="explore_price_format">%1$s VND</string>
+
+    <!-- Bookings Screen -->
+    <string name="bookings_search_hint">Tìm kiếm đặt chỗ</string>
+    <string name="bookings_title">Đặt chỗ</string>
+    <string name="bookings_all_transactions">Tất cả giao dịch</string>
+    <string name="bookings_ticket_label">Vé</string>
+    <string name="bookings_empty_title">Không có đơn hàng chờ xử lý</string>
+    <string name="bookings_empty_desc">Khi bạn thực hiện đặt chỗ, các đơn hàng đang chờ xử lý sẽ xuất hiện tại đây.</string>
+    <string name="bookings_action_refund">Hoàn tiền</string>
+    <string name="bookings_action_reviews">Đánh giá</string>
+    <string name="bookings_action_survey">Khảo sát nhanh</string>
+
+    <!-- Saved Items Screen -->
+    <string name="saved_title">Các mục đã lưu</string>
+    <string name="saved_view_all">Xem tất cả sản phẩm đã lưu</string>
+    <string name="saved_collection_label">Bộ</string>
+    <string name="saved_collection_title">Hãy sắp xếp các sản phẩm đã lưu!</string>
+    <string name="saved_collection_desc">Tạo danh sách yêu thích và lên kế hoạch dễ dàng khi sắp xếp các sản phẩm đã lưu với Bộ sưu tập!</string>
+    <string name="saved_create_collection">Tạo bộ sưu tập mới</string>
+    <string name="saved_empty_title">Bạn chưa lưu sản phẩm nào</string>
+    <string name="saved_empty_desc">Hãy cùng khám phá các sản phẩm của Traveloka và lưu lại sản phẩm bạn yêu thích.</string>
+
+    <!-- Common Actions -->
+    <string name="common_back">Quay lại</string>
+    <string name="common_save">Lưu</string>
+    <string name="common_share">Chia sẻ</string>
+    <string name="common_more">Thêm</string>
+
+    <string name="profile_logout">Đăng xuất</string>
+    <string name="profile_logout_desc">Đăng xuất khỏi tài khoản của bạn</string>
+
+    <!-- Login/Register Screen -->
+    <string name="login_welcome">Chào mừng </string>
+    <string name="login_phone_hint">Số điện thoại hoặc Email</string>
+    <string name="login_password_hint">Mật khẩu</string>
+    <string name="login_button">Đăng nhập</string>
+    <string name="register_button">Đăng ký</string>
+    <string name="login_or">HOẶC</string>
+    <string name="login_google">Tiếp tục với Google</string>
+    <string name="login_no_account">Chưa có tài khoản? Đăng ký ngay</string>
+    <string name="login_have_account">Đã có tài khoản? Đăng nhập</string>
+    <string name="login_gmail_password_hint">Nhập mật khẩu Gmail</string>
+    <string name="login_confirm_password_hint">Xác nhận mật khẩu</string>
+    <!-- Train Search Screen -->
+    <string name="train_search_title">Tìm kiếm Vé Tàu</string>
+    <string name="train_from_label">TỪ</string>
+    <string name="train_to_label">ĐẾN</string>
+    <string name="train_departure_date_label">NGÀY KHỞI HÀNH</string>
+    <string name="train_passengers_seat_label">HÀNH KHÁCH &amp; HẠNG GHẾ</string>
+    <string name="train_search_button">Tìm kiếm Tàu hỏa</string>
+    <string name="train_recent_searches">Tìm kiếm gần đây</string>
+
+    <!-- Train Results -->
+    <string name="train_results_title">Kết quả tìm kiếm</string>
+    <string name="train_book_now">Đặt Ngay</string>
+    <string name="train_specs_title">Đặc điểm kỹ thuật tàu</string>
+    <string name="train_policy_title">Chính sách đổi và hoàn</string>
+
+    <!-- Train Booking -->
+    <string name="train_booking_title">Đặt chỗ của tôi</string>
+    <string name="train_contact_info">Thông tin liên hệ</string>
+    <string name="train_passenger_info">Thông tin hành khách</string>
+    <string name="train_payment_qr_title">Thanh toán qua mã QR</string>
+    <string name="train_payment_success">Thanh toán thành công!</string>
+</resources>
